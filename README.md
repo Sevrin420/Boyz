@@ -11,6 +11,10 @@ npm --prefix server install
 npm --prefix server start        # → http://localhost:3000
 ```
 
+Not deployed anywhere yet. [DEPLOY.md](DEPLOY.md) is the note for when it is —
+what is already on the VPS, the four things that will collide with it, and the
+live player points that have to be carried over before the first deploy.
+
 ---
 
 ## The look
